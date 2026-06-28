@@ -56,7 +56,7 @@ This repo documents the build: the hardware, the software stack, the optimizatio
 The optimizations that actually mattered:
 
 - **1.9× MoE speedup** — switched MoE inference to `ik_llama.cpp`, nearly doubling throughput over mainline `llama.cpp`.
-- **Pipeline parallelism over tensor parallelism** — `PP=6, TP=1` for Qwen3.5-REAP-212B. The model's KV-head count (2) limits TP options, so pipeline parallel wins. ([decision log](#))
+- **Pipeline parallelism over tensor parallelism** — `PP=6, TP=1` for Qwen3.5-REAP-212B. The model's KV-head count (2) limits TP options, so pipeline parallel wins.
 - **Idle power cut to ~230 W** — vLLM 0.19.0 let me drop `--enforce-eager`; idle draw fell from prior baselines to ~230 W (vs ~1100 W under load).
 - **Power-limited to 280–300 W/GPU** — keeps 8 cards inside a ~3150 W PSU budget with headroom, at negligible throughput cost.
 - **1-second TTL GPU telemetry** — the monitor caches `pynvml` reads so the M5Stack display and dashboards stay live without hammering the driver.
