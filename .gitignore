@@ -1,0 +1,14 @@
+# Secrets / env — never publish
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Runtime
+*.log
+__pycache__/
+*.pyc
+
+# Local notes
+.DS_Store
