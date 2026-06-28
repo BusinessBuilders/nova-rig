@@ -1,0 +1,10 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define WIFI_SSID       "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
+#define SERVER_HOST     "192.168.1.XXX"
+#define SERVER_PORT     5555
+#define POLL_INTERVAL   2000  // milliseconds
+
+#endif

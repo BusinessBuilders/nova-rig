@@ -1,0 +1,14 @@
+[Unit]
+Description=GPU Monitor Server
+After=network.target
+
+[Service]
+Type=simple
+User=nova
+WorkingDirectory=/home/nova/Nova-Rig/gpu-monitor-server
+ExecStart=/home/nova/Nova-Rig/gpu-monitor-server/.venv/bin/python server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
